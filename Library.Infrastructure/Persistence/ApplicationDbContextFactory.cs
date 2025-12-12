@@ -14,7 +14,7 @@ public class ApplicationDbContextFactory : IDesignTimeDbContextFactory<Applicati
 {
     public ApplicationDbContext CreateDbContext(string[] args)
     {
-        // Cargar .env (desde la raíz de la solución)
+        // Cargar .env
         Env.Load();
 
         var server = Environment.GetEnvironmentVariable("MYSQL_SERVER");
